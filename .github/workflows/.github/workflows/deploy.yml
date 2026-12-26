@@ -1,3 +1,5 @@
+# Website deployment workflow
+
 name: Deploy MkDocs to GitHub Pages
 
 on:
